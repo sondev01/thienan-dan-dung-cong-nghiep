@@ -1,0 +1,16 @@
+{
+  "name": "thienan-dan-dung-cong-nghiep",
+  "owner": {
+    "name": "Ban Điều hành dự án Dân dụng và Công nghiệp"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Ban Điều hành dự án Dân dụng và Công nghiệp: 13 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-dan-dung-cong-nghiep",
+      "source": "./",
+      "description": "Skill theo vị trí của Ban Điều hành dự án Dân dụng và Công nghiệp: 13 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
